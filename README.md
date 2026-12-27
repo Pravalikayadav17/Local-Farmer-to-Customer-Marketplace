@@ -57,3 +57,4 @@ To create an inclusive digital marketplace where farmers can reach more customer
 ---
 
 *Note: Some features may require additional environment configuration, external service credentials, or browser permissions.*
+
